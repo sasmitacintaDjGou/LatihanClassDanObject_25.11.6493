@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "LatihanClassDanObject_25.11.6493": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

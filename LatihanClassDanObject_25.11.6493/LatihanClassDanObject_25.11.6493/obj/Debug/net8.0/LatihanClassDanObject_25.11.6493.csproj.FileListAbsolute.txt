@@ -1,0 +1,14 @@
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\bin\Debug\net8.0\LatihanClassDanObject_25.11.6493.exe
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\bin\Debug\net8.0\LatihanClassDanObject_25.11.6493.deps.json
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\bin\Debug\net8.0\LatihanClassDanObject_25.11.6493.runtimeconfig.json
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\bin\Debug\net8.0\LatihanClassDanObject_25.11.6493.dll
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\bin\Debug\net8.0\LatihanClassDanObject_25.11.6493.pdb
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\obj\Debug\net8.0\LatihanClassDanObject_25.11.6493.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\obj\Debug\net8.0\LatihanClassDanObject_25.11.6493.AssemblyInfoInputs.cache
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\obj\Debug\net8.0\LatihanClassDanObject_25.11.6493.AssemblyInfo.cs
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\obj\Debug\net8.0\LatihanClassDanObject_25.11.6493.csproj.CoreCompileInputs.cache
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\obj\Debug\net8.0\LatihanClassDanObject_25.11.6493.dll
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\obj\Debug\net8.0\refint\LatihanClassDanObject_25.11.6493.dll
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\obj\Debug\net8.0\LatihanClassDanObject_25.11.6493.pdb
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\obj\Debug\net8.0\LatihanClassDanObject_25.11.6493.genruntimeconfig.cache
+C:\Users\SasmitaGou\Documents\LatihanClassDanObject_25.11.6493\LatihanClassDanObject_25.11.6493\obj\Debug\net8.0\ref\LatihanClassDanObject_25.11.6493.dll
